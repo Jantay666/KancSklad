@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">КанцСклад</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="enter">Войти</string>
+    <string name="server">Адрес сервера</string>
+    <string name="back">Назад</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_products">Товары</string>
+    <string name="nav_reports">Отчёты</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="search_product">Поиск по наименованию</string>
+    <string name="search_check_product">Найти товар для чека</string>
+    <string name="to_payment">К оплате</string>
+    <string name="accept_payment">Принять оплату</string>
+    <string name="accept_supply">Принять поставку</string>
+    <string name="cancel">Отмена</string>
+    <string name="price_history">История цен</string>
+    <string name="change_price">Изменить цену</string>
+    <string name="export_pdf">Экспорт в PDF</string>
+    <string name="new_check">+ Новый чек</string>
+    <string name="logout">Выйти</string>
+    <string name="change_password">Сменить пароль</string>
+    <string name="empty">Записей нет</string>
+    <string name="payment_hint">После полной оплаты чек закрывается автоматически.</string>
+    <string name="supply_shortage">Принято меньше, чем заказано: поставка получит статус «Частично принята». Партии товара появятся на складе сразу после приёмки.</string>
+    <string name="admin_only">Раздел доступен только администратору</string>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Цвета дизайн-системы макета Figma -->
+<resources>
+    <color name="blue">#1565C0</color>
+    <color name="blue_dark">#0D47A1</color>
+    <color name="accent">#42A5F5</color>
+    <color name="bg">#F3F6FA</color>
+    <color name="text">#1F2933</color>
+    <color name="text_secondary">#6B7785</color>
+    <color name="green">#2E7D32</color>
+    <color name="red">#D32F2F</color>
+    <color name="orange">#EF6C00</color>
+    <color name="white">#FFFFFF</color>
+    <color name="line">#DCE3EA</color>
+    <color name="warn_bg">#FBE9DC</color>
+    <color name="info_bg">#E3EBF6</color>
+</resources>

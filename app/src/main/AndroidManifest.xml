@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- usesCleartextTraffic: сервер доступен по http – http://10.0.2.2:8080 (эмулятор) или http://IP-компьютера:8080 (телефон в той же сети Wi-Fi) -->
+    <application
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:supportsRtl="false"
+        android:theme="@style/AppTheme"
+        android:usesCleartextTraffic="true">
+
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".ui.MainActivity" />
+        <activity android:name=".ui.ProductsActivity" android:windowSoftInputMode="stateHidden" />
+        <activity android:name=".ui.ProductActivity" />
+        <activity android:name=".ui.PriceHistoryActivity" />
+        <activity android:name=".ui.SuppliesActivity" />
+        <activity android:name=".ui.SupplyActivity" />
+        <activity android:name=".ui.ReceiveSupplyActivity" android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".ui.ChecksActivity" />
+        <activity android:name=".ui.NewCheckActivity" android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".ui.PaymentActivity" android:windowSoftInputMode="adjustResize|stateHidden" />
+        <activity android:name=".ui.SearchListActivity" android:windowSoftInputMode="stateHidden" />
+        <activity android:name=".ui.ReportsActivity" />
+        <activity android:name=".ui.ReportActivity" />
+        <activity android:name=".ui.DictionariesActivity" />
+        <activity android:name=".ui.AccountsActivity" />
+        <activity android:name=".ui.ProfileActivity" />
+    </application>
+</manifest>
